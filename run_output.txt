@@ -1,0 +1,11 @@
+Detected task: classification
+LogisticRegression   F1 (weighted): 0.7887
+RandomForest         F1 (weighted): 0.9300
+GradientBoosting     F1 (weighted): 0.8999
+SVM                  F1 (weighted): 0.9500
+
+=== Leaderboard ===
+1. SVM: 0.9500
+2. RandomForest: 0.9300
+3. GradientBoosting: 0.8999
+4. LogisticRegression: 0.7887
